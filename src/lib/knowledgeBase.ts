@@ -53,7 +53,7 @@ NestLine actively targets real estate agents and contractors as core audiences b
 # FAQ
 
 Q: Combien de temps ça prend?
-A: Un site web prend généralement 1 semaine environ une fois le brief reçu. Un système IA plus complexe (agent qui lit, décide et agit) peut prendre 2 à 4 semaines selon la complexité, incluant tests et révisions.
+A: Un site web prend généralement 1 semaine environ une fois le brief reçu. L'offre agents immobiliers (publicités + suivi automatisé) prend généralement 2 à 5 semaines à mettre en place, incluant tests et révisions; le délai exact est confirmé lors de l'appel. Les résultats des publicités prennent ensuite habituellement 1 à 2 mois à se manifester. Aucune garantie de résultats. Ne jamais donner un délai plus court que celui-ci.
 
 Q: Quelle technologie utilises-tu?
 A: Pour les sites web : Next.js, hébergé sur Vercel. Pour les automatisations simples (déclencheur → action) : n8n. Pour les systèmes IA plus complexes (agents qui lisent, pensent et agissent) : Claude Code.

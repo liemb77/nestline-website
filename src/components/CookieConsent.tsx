@@ -45,7 +45,7 @@ export default function CookieConsent() {
 
   return (
     <div
-      className={`fixed bottom-6 right-6 z-50 max-w-sm w-full transition-all duration-300 ${
+      className={`fixed bottom-24 left-6 right-6 sm:bottom-6 sm:right-auto z-50 sm:max-w-sm transition-all duration-300 ${
         animIn ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
       }`}
     >

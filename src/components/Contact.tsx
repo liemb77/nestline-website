@@ -46,7 +46,7 @@ export default function Contact() {
               </div>
               <div className="grid grid-cols-1 gap-3">
                 <div className="rounded-2xl glass p-4 text-center">
-                  <p className="font-heading text-2xl text-white">2–5 {lang === "en" ? "days" : "jours"}</p>
+                  <p className="font-heading text-2xl text-white">2–5 {lang === "en" ? "weeks" : "semaines"}</p>
                   <p className="text-xs text-white/30 mt-1">{tx.statLabel}</p>
                 </div>
               </div>
