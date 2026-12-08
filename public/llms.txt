@@ -1,19 +1,15 @@
 # NestLine Automation
 
-> AI consulting agency based in Montreal, Quebec. We build done-for-you AI systems — lead capture, voice AI receptionists, customer service chatbots, internal knowledge bases, and full business automation — for small and mid-sized businesses across Quebec and Canada.
-
-NestLine serves contractors, real estate agents, financial advisors, and other service businesses. We also build custom websites and manage Google/Meta ad campaigns. Every AI engagement includes a one-time setup fee plus a monthly retainer covering hosting, monitoring, and ongoing improvements.
+> A small Montreal team that helps small, growing Quebec businesses get their time back. We find the repetitive work that eats an owner's week and automate it with AI, built around the tools the business already uses, running on the client's own accounts, and done the safe way.
 
 ## Services
 
-- [AI Consulting](https://nestlineautomation.ca/en/ai-consulting): Done-for-you AI systems — lead capture & follow-up agents, customer service chatbots, internal knowledge base (RAG) agents, voice AI receptionists, document processing, appointment booking, and full business automation. Custom-quoted after a free discovery call; initial build often takes 2–5 days once access and inputs are available, though testing, revisions, and approval can extend the total timeline.
-- [Website Design](https://nestlineautomation.ca/en/websites): Custom, mobile-responsive websites built to convert, automation-ready from day one. Starting from $1,500 setup + $150/month.
-- [Ads Management](https://nestlineautomation.ca/en/ads): Google and Meta ad campaign management with full transparency and no hidden fees.
+- [Custom AI Automation](https://nestlineautomation.ca/en): Automations for repetitive work (emails, follow-ups, copying info between apps, invoices, client requests), with a simple dashboard to see them working. Founding offer, 3 spots: 1–2 simple automations built and run free for one month, then $500/month for maintenance or the client keeps it and runs it themselves. Typical setup time: 2–5 weeks, confirmed on the call.
+- [Website Design](https://nestlineautomation.ca/en/websites): Custom, mobile-responsive bilingual websites for small businesses, live in about a week. $1,500 setup + $150/month.
 
 ## Company
 
-- [About / Homepage](https://nestlineautomation.ca/en): Overview of NestLine's three core services and how we work. Also available in French at [nestlineautomation.ca/fr](https://nestlineautomation.ca/fr).
-- [Contact / Book a Call](https://cal.com/liem-blouin/discovery?overlayCalendar=true): Free discovery call to discuss a project.
-- Founded and led by Liem Blouin (Founder) and Justin Berthelette (Sales), based in Montreal, Quebec, Canada.
-- Areas served: Montreal, Laval, Longueuil, Quebec City, Gatineau, and the broader province of Quebec.
+- [Homepage](https://nestlineautomation.ca/en), also in French at [nestlineautomation.ca/fr](https://nestlineautomation.ca/fr).
+- [Book a Call](https://book.nestlineautomation.ca/): free 30-minute call.
+- Founded by Liem Blouin (Founder) with Justin Berthelette, based in Montreal, Quebec, Canada. Serving businesses across Quebec.
 - Contact: liem@nestlineautomation.ca
