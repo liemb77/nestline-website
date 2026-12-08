@@ -19,7 +19,7 @@ NestLine finds the repetitive work that eats a business owner's week (same email
 ## Secondary offer: Business Websites (any trade/industry)
 Fast, clean, mobile-ready websites built to convert, live in about a week, automation-ready from day one.
 **Pricing (public, always fine to quote):** $1,500 setup + $150/month for hosting, updates, and ongoing support/changes (no extra charge for reasonable changes). Custom design for the client's business, fully mobile responsive, contact form + Google Maps, deployed on GitHub + Vercel, SEO basics included.
-Bundle: adding NestLine's Starter automation with a website saves $200 on the setup fee.
+Website clients can also join the automation founding offer (while spots remain).
 
 ## Delivered so far: websites only (OP Gestion Financière Stratégique, DJ2 Services). NestLine has NOT yet delivered an automation to an outside client; the founding offer exists to get the first ones. Never claim past automation clients. For anything bigger than the founding offer, say pricing depends on scope and invite them to book a call.
 
