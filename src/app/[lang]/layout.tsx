@@ -37,13 +37,13 @@ const META = {
   en: {
     title: "NestLine Automation: AI Consulting Agency in Montreal, Quebec",
     description:
-      "NestLine is a Montreal-based AI consulting agency helping Quebec businesses save time and grow faster with custom AI systems, websites, and ad management.",
+      "NestLine is a small Montreal team that automates repetitive work for Quebec small businesses with custom AI automations and websites.",
     ogLocale: "en_CA",
   },
   fr: {
     title: "NestLine Automation : Agence de Consultation IA à Montréal, Québec",
     description:
-      "NestLine est une agence de consultation IA basée à Montréal qui aide les entreprises du Québec à gagner du temps et à croître grâce à des systèmes IA sur mesure, des sites web et la gestion de publicités.",
+      "NestLine est une petite équipe de Montréal qui automatise les tâches répétitives des petites entreprises du Québec grâce à des automatisations IA et des sites web sur mesure.",
     ogLocale: "fr_CA",
   },
 } as const;
@@ -132,7 +132,7 @@ export default async function LangLayout({
         "@id": `${SITE}/#localbusiness`,
         "name": "NestLine Automation",
         "description":
-          "Montreal-based AI consulting agency helping Quebec businesses save time and grow faster. We build custom AI systems, websites, and manage ad campaigns.",
+          "Small Montreal team that automates repetitive work for Quebec small businesses with custom AI automations and websites.",
         "url": SITE,
         "email": "liem@nestlineautomation.ca",
         "telephone": "+15143866281",
